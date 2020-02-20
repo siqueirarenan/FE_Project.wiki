@@ -2,7 +2,7 @@ This is a basic finite element (FE) script for 3D analysis of structural compone
 
 # Example model
 
-For an example of how to create an input file (.rcae), submit, save results and plot results, check the file "Example_model_creation.py". This is a classical MBB beam problem where displacement, Von Mises stress, and compliance field are calculated.
+For an example of how to create an input file (.rcae), submit, save results and plot results, check the file "**Example_model_creation.py**". This is a classical MBB beam problem where displacement, Von Mises stress, and compliance field are calculated.
 
 The code makes use of functions that are highly related to Abaqus scripting functions to create the model. At the moment, only a hexagonal linear mesh is available. The mesh can be manually created (elements connectivity and nodes coordinates), but in the example, it was created with a simplistic function for cubic structures.
 
